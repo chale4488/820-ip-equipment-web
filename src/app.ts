@@ -19,7 +19,7 @@ function showMessage(text: string, isError = false): void {
 }
 
 async function loadEquipments(): Promise<boolean> {
-  showMessage("กํา ลังโหลด...");
+  showMessage("กําลังโหลด...");
   const result = await service.getAll();
   if (result.error !== null || result.data === null) {
     showMessage(result.error ?? "ไม่พบข้อมูล", true);
